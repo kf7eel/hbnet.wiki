@@ -1,1 +1,1 @@
-Welcome to the GPS/Data wiki!
+Welcome to the HBNet wiki!
