@@ -1,0 +1,5 @@
+HBNet is an application designed to build and operate a DMR server, or multiple servers.
+
+HBNet consists of 2 parts, the DMR server (hbnet.py) and the web service. The web service contains all the user/administrative functions and features, and stores the configuration of multiple DMR servers (hbnet.py). The DMR server (hbnet.py) is the actual DMR server. This is what repeaters and hotspots connect to. The web service is also completely optional, meaning you can still have most, if not all, of the features of HBNet configured via hbnet.cfg and rules.py.
+
+When hbnet.py starts, it requests a configuration from the web service. Multiple DMR servers can be configured and administrated through the web service. The web service checks the server_secret sent by hbnet.py. If the server secret sent by hbnet.py matches what is in the web service DB, then the web service responds with the configuration (including rules).
