@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 Multiple DMR servers can be managed from the HBNet Web Service. This pages describes the **Manage Servers** page in HBNet.
 
@@ -6,7 +6,9 @@ When adding a new server configuration to HBNet, it is important to remember tha
 
 You will also notice that the default values for a server configuration are identical to the example configuration file from hblink. Every aspect of a server configuration can be managed in the web service, however there are 2 sections in the configuration file that you will need to modify (**[LOGGER]** and **[WEB_SERVICE]**).
 
-### Configuration
+## Configuration
+
+### Server
 
 The first box of options contains items not found in "original hblink".
 
