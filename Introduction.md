@@ -7,3 +7,7 @@ When hbnet.py starts, it requests a configuration from the web service. Multiple
 ## Features
 
 ## Miscellaneous Features
+
+## Data Gateway Radio Compatibility
+
+## Credits
