@@ -117,6 +117,8 @@ Connect Systems GPS enabled radios
 
 **M0GLJ** - For assisting with Motorola testing.
 
+**G7RZU** - For creating FreeDMR and the awesome proxy script.
+
 ## Resources for DMR data
 
 I spent many hours looking at the following for this project. You may find these links useful.
