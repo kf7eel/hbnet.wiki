@@ -1,3 +1,5 @@
+HBNet is a fork of [HBlink3](https://github.com/HBLink-org/hblink3) that extends the functionality of HBLink through several features, making it more of a usable application and less of a framework. HBNet aims to be complete and ready to use application that can be used to build and run a DMR network.
+
 HBNet is an application designed to build and operate a DMR server, or multiple servers to form a network.
 
 HBNet consists of 2 parts, the DMR server (hbnet.py) and the web service. The web service contains all the user/administrative functions and features, and stores the configuration of multiple DMR servers (hbnet.py). hbnet.py is the actual DMR server. This is what repeaters and hotspots connect to. The web service is also completely optional, meaning you can still have most, if not all, of the features of HBNet configured via hbnet.cfg and rules.py.
@@ -5,6 +7,55 @@ HBNet consists of 2 parts, the DMR server (hbnet.py) and the web service. The we
 When hbnet.py starts, it requests a configuration from the web service. Multiple DMR servers can be configured and administrated through the web service. hbnet.py will need to be restarted for changes in the web service to take effect.
 
 ## Features
+
+### User end features:
+
+* Handles user registration and email verification
+
+* Individual hotspot passphrases for each user
+
+* Automatic retrieval of DMR IDs on registration
+
+* Automatically generate talkgroup pages
+
+* Automatically generates a script for Pi-Star setup (WORK IN PROGRESS)
+
+* Map of currently connected peers
+
+
+### Administrative features:
+
+* Administrate multiple DMR servers through a single web service
+
+* Optional manual approval of new users
+
+* Multiple Admin user logins
+
+
+### OpenBridge additions
+
+* Enhanced unit call routing between connected servers. Every server known which server every subscribers is on.
+
+* Optionally encrypt data sent over OpenBridge
+
+
+### Data Gateway (APRS/SMS)
+
+* Compatable with HBNet and original HBLink.
+
+* Connect your server via OpenBridge or MMDVM.
+
+* Decodes GPS positions and generates APRS positions
+
+* Simple web dashboard
+
+
+
+### Other features
+
+* SQLite or MySQL backend
+
+* APRS and SMS features (WORK IN PROGRESS)
 
 ## Miscellaneous Features
 
