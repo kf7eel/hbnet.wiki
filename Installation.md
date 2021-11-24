@@ -3,6 +3,8 @@ HBNet is composed of 2 parts, the web service and hbnet.py. The web service cont
 
 ## Using Docker
 
+**Note:** The Docker image for HBNet Web Service includes NGINX. It is designed to be used in production and can be configured to use SSL.
+
 
 ## Using Python
 
