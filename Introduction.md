@@ -57,7 +57,17 @@ When hbnet.py starts, it requests a configuration from the web service. Multiple
 
 * APRS and SMS features (WORK IN PROGRESS)
 
-## Miscellaneous Features
+## Miscellaneous Data Gateway Features
+
+In an attempt to make DMR SMS more useful, the data gateway contains several unique features. Time will tell if they are useful or not.
+
+**Bulletin Board** - The bulletin board started as a way for users to see if the gateway could decode SMS messages from their radios. Essentially, the Bulletin Board will display whatever you send to it.
+
+**Social Status** - Social Status is an attempt to create a social media like service that can be used via SMS. Users can post to Social Status. Posts can be viewed on the dashboard, or retrieved via SMS.
+
+**Tiny Pages** - Tiny Pages are statically retrievable pieces of information. A tiny page can be created by a user in the web service. A tiny page can be retrieved via SMS with a simple command. Potential uses include help messages, net schedule messages, or whatever you can think of.
+
+**Hashtags** - Anytime an SMS, Social Status post, or Bulletin Board entry contain a hashtag (#), it will be listed on this page. Yet another social media like feature.
 
 ## Data Gateway Radio Compatibility
 
