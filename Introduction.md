@@ -57,7 +57,8 @@ When hbnet.py starts, it requests a configuration from the web service. Multiple
 
 * APRS and SMS features (WORK IN PROGRESS)
 
-## Miscellaneous Data Gateway Features
+
+### Miscellaneous Data Gateway Features
 
 In an attempt to make DMR SMS more useful, the data gateway contains several unique features. Time will tell if they are useful or not.
 
@@ -71,7 +72,7 @@ In an attempt to make DMR SMS more useful, the data gateway contains several uni
 
 ## Data Gateway Radio Compatibility
 
-### Confirmed working:
+### Confirmed working
 Actually tested
 
  | Radio | GPS | SMS Decode | SMS Encode |
@@ -87,7 +88,7 @@ Actually tested
  
  *RT73 must have unconfirmed data setting enabled.
 
-### Highly suspected to work:
+### Highly suspected to work
 Not tested yet, but will most likely work.
 
  | Radio | GPS | SMS Decode | SMS Encode |
@@ -107,7 +108,7 @@ Not tested yet, but will most likely work.
  | Motorola DP3601| WIP | WIP | Not Tested |
 
 
-### Would like to test:
+### Would like to test
 
 Connect Systems GPS enabled radios
 
