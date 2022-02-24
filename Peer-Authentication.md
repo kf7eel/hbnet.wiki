@@ -1,1 +1,3 @@
-Description of peer authentication, and how to use.
+HBNet includes an optional PEER authentication system. This includes the use of generated passphrases and access control from the web service.
+
+When a PEER (hotspot/repeater) connects to HBNet, the core (hbnet.py) will query the web service and find out if the DMR ID is allowed to connect and what passphrase authentication method to use (generated, custom, or legacy passphrase). If the supplied passphrase matches the authentication method, and the supplied DMR ID is associated with a user account that is enabled, then the PEER will be authenticated.
