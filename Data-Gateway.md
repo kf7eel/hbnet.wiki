@@ -1,4 +1,9 @@
-The data gateway can be used with FreeDMR or HBLink. You don't need to switch to HBNet to use the data gateway.
+The data gateway can be used with FreeDMR or HBLink. You don't need to switch to HBNet to use the data gateway. The HBNet web service also functions as a dashboard.
+
+### FreeDMR and HBLink
+1. Change mode in the web service configuration to DASH_ONLY. This will hide all of the non relavent things and only display options and pages relavent to DMR data. This option is designed for use with FreeDMR and HBLink. If you are using the data gateway with HBNet, set mode to FULL.
+
+2. Create a server configuration by going to Admin > Manage Servers, then Add Server.
 
 ### Miscellaneous Data Gateway Features
 
