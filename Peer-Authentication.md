@@ -5,3 +5,6 @@ When a PEER (hotspot/repeater) connects to HBNet, the core (hbnet.py) will query
 
 ### Generated Passphrases
 Passphrase generation is set in config.py of the web service and/or the configuation file for the core (hbnet.py). There are several values that should be changed from the default values. Often, the generated passphrase for each user is very long. You can shorten the passphrase to a specific length in the configuration. 
+
+### Administrative Functions
+Navigating to Admin > Manage Users, yoi will see all registered users. Clicking on any of the users will bring up a page where you can perform administrative functions. Among them is a field labled MMDVM Authentication Settings. This field contains all associated DMR IDs of the user, and the authentication method for each ID. 
