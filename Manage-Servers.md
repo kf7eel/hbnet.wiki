@@ -8,7 +8,15 @@ You will also notice that the default values for a server configuration are iden
 
 ## Configuration
 
+### Rule Import/Export
+
+**Import Rules** - Copy and paste rules.py to automatically create rules for server. **SYSTEMS (MASTER, PROXY, PEER, OBP, etc.) must already exist before you import rules. You must create these if they don't already exist in the server configuration.**
+
+**Export Rules** - Prints out a Python dictionary that can be placed in rules.py.
+
 ### Server
+
+**Delete Server** - Deletes server configuration. Will also delete MASTER, PEER, OBP, etc. associated with server.
 
 The first box of options contains items not found in "original hblink".
 
