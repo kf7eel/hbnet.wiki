@@ -91,4 +91,4 @@ Set to true if you want to use individual passphrases. The rest of this is confi
 
 **Use short passphrase:** Shorten the passphrase used for user authentication.
 
-**Burned IDs File:** Name of file containing compromised passphrases.
+**Burned IDs File:** Name of file containing compromised passphrases. See [PEER Authentication](https://github.com/kf7eel/hbnet/wiki/Peer-Authentication) for more on this.
