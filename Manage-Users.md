@@ -1,0 +1,1 @@
+This page lists all of the registered users. Clicking on any of the usernames will open a page.
