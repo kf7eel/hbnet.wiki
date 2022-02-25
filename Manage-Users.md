@@ -19,7 +19,7 @@ The first box displays a list of all known DMR IDs associated with the user, and
 
 **Portal email** - Email address associated with account. Can be changed.
 
-**Portal username **- Username. Can be changed. **Username must be a callsign.** This is used to query radioid.net and for a lot of other functions that depend on a call sign. If username is not a callsign, querying radioid.net will fail. This can cause problems down the road. If you just want to create a user that does not use any type of radio service, such as an admin only user, the username can be anything.
+**Portal username**- Username. Can be changed. **Username must be a callsign.** This is used to query radioid.net and for a lot of other functions that depend on a call sign. If username is not a callsign, querying radioid.net will fail. This can cause problems down the road. If you just want to create a user that does not use any type of radio service, such as an admin only user, the username can be anything.
 
 **Portal password** - Password used to login to web service. Can be changed.
 
