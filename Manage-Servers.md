@@ -6,7 +6,7 @@ When adding a new server configuration to HBNet, it is important to remember tha
 
 You will also notice that the default values for a server configuration are identical to the example configuration file from hblink. 
 
-Every aspect of a server configuration can be managed in the web service, however t_here are 2 sections in the configuration file that you will need to modify_ (**[LOGGER]** and **[WEB_SERVICE]**).
+Every aspect of a server configuration can be managed in the web service, however _there are 2 sections in the configuration file that you will need to modify_ (**[LOGGER]** and **[WEB_SERVICE]**).
 
 ## Configuration
 
