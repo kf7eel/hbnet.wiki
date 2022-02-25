@@ -2,6 +2,7 @@ This page contains contains the name, description, and all of the rule configura
 
 ### Add Talk Group
 This page will create information for a talkgroup. This information is used when generating talkgroup display pages. 
+
 **Name** - Name of talkgroup
 
 **Description** - Description of talkgroup
