@@ -27,9 +27,9 @@ Actually tested
  | Anytone D878| YES | YES | YES |
  | Anytone D578| YES | YES | Most Likely |
  | BTech DMR-6x2 | YES | Most likely | Not Tested |
- | MD-380 (MD380tools, no GPS) | - | YES | WIP |
- | MD-380 (stock firmware, GPS) | YES | Most likely | Not Tested |
- | MD-390 (stock firmware) | YES | YES |  Not Tested |
+ | MD-380 (MD380tools, no GPS) | - | YES | YES |
+ | MD-380 (stock firmware, GPS) | YES | Most likely | Most likely |
+ | MD-390 (stock firmware) | YES | YES |  Most likely |
  | Retevis RT73* | YES | YES |  Not Tested |
  | Ailunce HD1 | YES | YES |  Not Tested |
  
