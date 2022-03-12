@@ -1,10 +1,5 @@
 The data gateway can be used with FreeDMR or HBLink. You don't need to switch to HBNet to use the data gateway. The HBNet web service also functions as a dashboard.
 
-### FreeDMR and HBLink
-1. Change mode in the web service configuration to DASH_ONLY. This will hide all of the non relavent things and only display options and pages relavent to DMR data. This option is designed for use with FreeDMR and HBLink. If you are using the data gateway with HBNet, set mode to FULL.
-
-2. Create a server configuration by going to Admin > Manage Servers, then Add Server Config. Enter a name for your gateway and a server secret. Both off these will be added to your data_gateway.cfg file. Dashboard URL, host, and unit call timeout do not apply to the dara gateway. Finish filling out the fields to your needs. The defaults should be OK. Click Save. Once you are back at the Manage Servers page, click on the name of the server you just created. Then go to "Add options for data gateway".
-
 ### Miscellaneous Data Gateway Features
 
 In an attempt to make DMR SMS more useful, the data gateway contains several unique features. Time will tell if they are useful or not.
@@ -26,12 +21,14 @@ Actually tested
  |-------|:---:|:---:|:---:|
  | Anytone D878| YES | YES | YES |
  | Anytone D578| YES | YES | Most Likely |
+ | Anytone D868 | Most liely | YES | Most Likely |
  | BTech DMR-6x2 | YES | Most likely | Not Tested |
  | MD-380 (MD380tools, no GPS) | - | YES | YES |
  | MD-380 (stock firmware, GPS) | YES | Most likely | Most likely |
  | MD-390 (stock firmware) | YES | YES |  Most likely |
  | Retevis RT73* | YES | YES |  Not Tested |
  | Ailunce HD1 | YES | YES |  Not Tested |
+ | Radioddity GD-73e | Unknown | Most likely | YES |
  
  *RT73 must have unconfirmed data setting enabled.
 
@@ -40,7 +37,6 @@ Not tested yet, but will most likely work.
 
  | Radio | GPS | SMS Decode | SMS Encode |
  |-------|:---:|:---:|:---:|
- | Anytone D868 | Most likely | Most Likely | Most Likely |
  | TYT MD-2017 | Most likely | Likely | Unknown |
  | TYT MD-9600 | Most likely | Likely | Unknown |
  | Retevis RT8 | Most likely | Likely | Unknown |
