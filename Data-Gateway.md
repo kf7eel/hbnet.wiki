@@ -55,6 +55,11 @@ Not tested yet, but will most likely work.
 
 Connect Systems GPS enabled radios
 
+## PEER APRS positions
+
+When configured, the HBNet core (hbnet.py) will send a list of PEERs to a data gateway that are connected to a MASTER or PROXY where STAT_APRS_POSITIONS are enabled. Positions for the connected hotspots or repeaters are generated and uploaded on the same timer as IGATE_BEACON_TIME in the configuration.
+
+The hotspot **Description** field becomes the APRS comment, and an SSID containing a letter is assigned based on the last 2 digits of the hotspot's DMR ID, if it is over 7 digits long. The last to digits correspond to a letter of the alphabet. For example, a hotspot connected with a DMR ID of __1234567__01 will have an ending digit of 01, which corresponds to the letter A. An ending in 02 would be B, and so on.
 
 ### APRS TOCALL
 In December of 2020, the project was granted a TOCALL of **APHBLx** by Bob Bruniga (WB4APR), founder of APRS. The TOCALL field in APRS is used to identify the hardware of software of the sending station. See the official list at [http://www.aprs.org/aprs11/tocalls.txt](http://www.aprs.org/aprs11/tocalls.txt).
